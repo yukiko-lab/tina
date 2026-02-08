@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Христина 💗</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'MADE Dillan Rus', sans-serif;
+      background: linear-gradient(180deg, #fde2e4, #f9c5d1, #fbcfe8);
+      color: #4a2c2a;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2.0em;
+      margin-bottom: 10px;
+    }
+    p {
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+      font-size: 1.05em;
+    }
+    .card {
+      background: rgba(255,255,255,0.6);
+      border-radius: 20px;
+      padding: 15px;
+      margin: 40px auto;
+      max-width: 700px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.05);
+    }
+    iframe {
+      border-radius: 20px;
+      margin-top: 15px;
+    }
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards;
+    }
+    .delay-1 { animation-delay: 0.4s; }
+    .delay-2 { animation-delay: 0.8s; }
+    .delay-3 { animation-delay: 1.2s; }
+
+    @keyframes fadeUp{
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .secret-img {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 999;
+    }
+    .secret-img img{
+      max-width: 80%;
+      max-height: 60%;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+    .secret-img p{
+      margin-top: 15px;
+      color: white;
+      font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 class="fade-up">Тина этот сайт — про тебя 🌸</h1>
+  <p class="fade-up delay-1">И про то как ты стала моим любимым человеком</p>
+
+  <div class="card fade-up delay-2">
+    <p>
+      Я долго думал что подарить тебе на 14 февраля   
+      и понял что не хочу дарить временную вещь которая спустя какое то время испортится  
+      я хочу подарить тебе то что останется навсегда и запомнится надолго<br><br>
+
+      Ты тот самый человек с которым даже обычные и скучные дни становятся особенными  
+      с тобой смешно спокойно иногда хаотично но всегда тепло и уютно <br><br>
+
+      Мне нравится как ты смеёшься  
+      как ты умеешь быть серьёзной и абсолютно несерьёзной одновременно  
+      и как рядом с тобой я чувствую себя самим собой и будто я на своем месте<br><br>
+
+      Этот сайт напоминание о том  
+      что где бы мы ни были  
+      я всегда выбираю тебя
+    </p>
+  </div>
+
+  <div class="card fade-up delay-3">
+    <h2>Песни которые напоминают мне тебя </h2>
+
+    <iframe style="border:none" 
+      src="https://open.spotify.com/embed/playlist/1v2h6IBsR8Nwb8wSt59GKq?si=ba38b5cebf6c4110"
+      width="100%" height="380" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+    </iframe>
+
+    <p>Включай по очереди желательно в наушниках</p>
+  </div>
+
+  <div class="footer">
+    Если вдруг ты забудешь насколько ты важна мне просто вернись на этот сайт
+  </div>
+
+  <p id="secret" style="margin-top:40px; font-size:0.85em; opacity: 0.6; cursor:pointer;">
+    НЕ ЖМИ!
+  </p>
+  <div id="secretImg" class="secret-img">
+    <img src="secret.jpg" alt="секрет">
+    <p> БЕАЧ ГОВОРИЛ НЕ ЖМАТЬ </p>
+  </div>
+  <script>
+    let clicks = 0;
+    const secret = document.getElementById("secret");
+    const secretImg = document.getElementById("secretImg");
+    secret.onclick = () => {
+      clicks++;
+      if (clicks == 3) {
+        secretImg.style.display = "flex";
+      }
+    };
+    secretImg.onclick = () => {
+      secretImg.style.display = "none"
+    };
+  </script>
+</body>
+</html>
